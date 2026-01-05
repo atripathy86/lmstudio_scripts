@@ -1,0 +1,5 @@
+lmstudio
+python-dotenv
+pydantic
+# Optional: add model-specific packages if needed
+# e.g., nomic_embedding or others depending on your setup
